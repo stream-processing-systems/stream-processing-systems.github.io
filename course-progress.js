@@ -68,7 +68,72 @@
     render();
   }
 
-  const start = () => { decorateSidebar(); setupToggle(); };
+  function decorateCoursePath() {
+    document.querySelectorAll('[data-course-articles]').forEach((card) => {
+      let articles;
+      try { articles = JSON.parse(card.dataset.courseArticles); } catch { return; }
+      if (!Array.isArray(articles)) return;
+      const done = articles.filter((key) => stateOf(key) === 'done').length;
+      card.querySelector('[data-course-read-count]').textContent = String(done);
+      card.querySelector('progress').value = done;
+      card.querySelector('.course-progress').dataset.state = done === 0 ? 'new' : done === articles.length ? 'done' : 'seen';
+    });
+  }
+
+  function decorateNextArticle() {
+    const link = document.querySelector('[data-course-next]');
+    if (!link) return;
+    let articles;
+    try { articles = JSON.parse(link.dataset.courseNext); } catch { return; }
+    const started = Object.values(progress).some((state) => state === 'seen' || state === 'done');
+    const startButton = document.querySelector('[data-course-start]');
+    const total = document.querySelector('[data-course-total]');
+    if (startButton) startButton.hidden = started;
+    if (total) total.hidden = !started;
+    const totalRead = document.querySelector('[data-course-total-read]');
+    const done = articles.filter((article) => stateOf(articleKey(article.href)) === 'done').length;
+    if (totalRead) totalRead.textContent = String(done);
+    const totalProgress = document.querySelector('[data-course-total-progress]');
+    if (totalProgress) {
+      totalProgress.setAttribute('aria-valuenow', String(done));
+      totalProgress.querySelectorAll('[data-course-section-articles]').forEach((segment) => {
+        let sectionArticles;
+        try { sectionArticles = JSON.parse(segment.dataset.courseSectionArticles); } catch { return; }
+        const sectionDone = sectionArticles.filter((key) => stateOf(key) === 'done').length;
+        segment.firstElementChild.style.width = `${sectionDone / sectionArticles.length * 100}%`;
+      });
+    }
+    const lastDone = articles.findLastIndex((article) => stateOf(articleKey(article.href)) === 'done');
+    const next = articles[lastDone + 1] ?? articles.find((article) => stateOf(articleKey(article.href)) !== 'done');
+    link.parentElement.hidden = !started || !next;
+    if (!next) return;
+    link.href = next.href;
+    link.querySelector('.pagination-title').textContent = next.title;
+    link.querySelector('.pagination-section').textContent = next.section;
+  }
+
+  function setupReset() {
+    const button = document.querySelector('[data-course-progress-reset]');
+    if (!button) return;
+    button.addEventListener('click', () => {
+      try { localStorage.removeItem(storageKey); } catch { /* storage may be off */ }
+      Object.keys(progress).forEach((key) => delete progress[key]);
+      decorateSidebar();
+      decorateCoursePath();
+      decorateNextArticle();
+    });
+  }
+
+  window.addEventListener('storage', (event) => {
+    if (event.key !== storageKey && event.key !== null) return;
+    Object.keys(progress).forEach((key) => delete progress[key]);
+    Object.assign(progress, load());
+    decorateSidebar();
+    decorateCoursePath();
+    decorateNextArticle();
+  });
+
+  const start = () => { decorateSidebar(); decorateCoursePath(); decorateNextArticle(); setupToggle(); setupReset(); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
   else start();
 })();
