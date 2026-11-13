@@ -25,6 +25,10 @@
 - [Consumer groups and replay in Kafka](https://stream-processing-systems.github.io/en/course/distribution/consumer-groups-and-replay-in-kafka.md)
 - [How long does Kafka keep history?](https://stream-processing-systems.github.io/en/course/distribution/how-long-does-kafka-keep-history.md)
 - [Capturing changes from a database](https://stream-processing-systems.github.io/en/course/distribution/capturing-changes-from-a-database.md)
+- [From changes to a current table](https://stream-processing-systems.github.io/en/course/tables/from-changes-to-a-current-table.md)
+- [Joining events with changing reference data](https://stream-processing-systems.github.io/en/course/tables/joining-events-with-changing-reference-data.md)
+- [Joining two streams in time](https://stream-processing-systems.github.io/en/course/tables/joining-two-streams-in-time.md)
+- [A query that keeps updating](https://stream-processing-systems.github.io/en/course/tables/a-query-that-keeps-updating.md)
 
 ## Русский
 
@@ -49,3 +53,7 @@
 - [Группы потребителей и воспроизведение в Kafka](https://stream-processing-systems.github.io/ru/course/distribution/consumer-groups-and-replay-in-kafka.md)
 - [Как долго Kafka хранит историю?](https://stream-processing-systems.github.io/ru/course/distribution/how-long-does-kafka-keep-history.md)
 - [Захват изменений из базы данных](https://stream-processing-systems.github.io/ru/course/distribution/capturing-changes-from-a-database.md)
+- [От изменений к текущей таблице](https://stream-processing-systems.github.io/ru/course/tables/from-changes-to-a-current-table.md)
+- [Соединение событий с меняющимися справочными данными](https://stream-processing-systems.github.io/ru/course/tables/joining-events-with-changing-reference-data.md)
+- [Соединение двух потоков во времени](https://stream-processing-systems.github.io/ru/course/tables/joining-two-streams-in-time.md)
+- [Запрос, который обновляет результат](https://stream-processing-systems.github.io/ru/course/tables/a-query-that-keeps-updating.md)
