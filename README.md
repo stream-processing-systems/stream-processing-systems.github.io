@@ -6,7 +6,7 @@ An open course on how stream processing systems are organized and how they work.
 
 Follow events from their source to a continuously updated result. Learn why time, state, and recovery matter, how Kafka fits into the system, and what happens when events arrive late or twice.
 
-**[Start learning in English](https://stream-processing-systems.github.io/en/course/introduction/why-stream-processing/)** | **[Читать на русском](https://stream-processing-systems.github.io/ru/course/introduction/why-stream-processing/)**
+**[Start learning](https://stream-processing-systems.github.io/en/course/introduction/why-stream-processing/)**
 
 ## Who is this for?
 
@@ -20,7 +20,7 @@ The focus is on concepts and architectural trade-offs. Connected examples follow
 
 ### Published
 
-24 articles are available in both English and Russian. Each link opens the first article in that section.
+24 articles are available. Each link opens the first article in that section.
 
 - [Introduction](https://stream-processing-systems.github.io/en/course/introduction/why-stream-processing/): when to process data as it arrives, periodically, or on demand.
 - [Fundamentals](https://stream-processing-systems.github.io/en/course/fundamentals/what-does-an-event-tell-us/): events, sources and sinks, transformations, state, and grouping by key.
@@ -39,7 +39,7 @@ The focus is on concepts and architectural trade-offs. Connected examples follow
 
 ## Errors and questions
 
-[Open an issue](https://github.com/stream-processing-systems/stream-processing-systems.github.io/issues/new/choose) in English or Russian to report an error or ask a question. For an error, include the article link and the passage or behavior you think needs fixing.
+[Open an issue](https://github.com/stream-processing-systems/stream-processing-systems.github.io/issues/new/choose) to report an error or ask a question. For an error, include the article link and the passage or behavior you think needs fixing.
 
 See [Contributing](CONTRIBUTING.md) for correction and topic suggestion guidelines.
 

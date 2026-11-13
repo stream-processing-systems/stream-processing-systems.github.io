@@ -6,7 +6,7 @@
 
 Проследим путь событий от источника до непрерывно обновляемого результата. Разберём, зачем учитывать время, хранить состояние и восстанавливать обработку, какую роль играет Kafka и что происходит, когда события запаздывают или приходят дважды.
 
-**[Начать обучение на русском](https://stream-processing-systems.github.io/ru/course/introduction/why-stream-processing/)** | **[Read in English](https://stream-processing-systems.github.io/en/course/introduction/why-stream-processing/)**
+**[Начать обучение](https://stream-processing-systems.github.io/ru/course/introduction/why-stream-processing/)**
 
 ## Для кого этот курс?
 
@@ -20,7 +20,7 @@
 
 ### Опубликовано
 
-24 статьи доступны на русском и английском. Каждая ссылка открывает первую статью раздела.
+Доступны 24 статьи. Каждая ссылка открывает первую статью раздела.
 
 - [Введение](https://stream-processing-systems.github.io/ru/course/introduction/why-stream-processing/): когда обрабатывать данные по мере поступления, периодически или по запросу.
 - [Основы](https://stream-processing-systems.github.io/ru/course/fundamentals/what-does-an-event-tell-us/): события, источники и получатели, преобразования, состояние и группировка по ключу.
@@ -39,7 +39,7 @@
 
 ## Ошибки и вопросы
 
-[Создайте issue](https://github.com/stream-processing-systems/stream-processing-systems.github.io/issues/new/choose) на русском или английском, чтобы сообщить об ошибке или задать вопрос. Если нашли ошибку, приложите ссылку на статью и укажите фрагмент текста или поведение, которое считаете неверным.
+[Создайте issue](https://github.com/stream-processing-systems/stream-processing-systems.github.io/issues/new/choose), чтобы сообщить об ошибке или задать вопрос. Если нашли ошибку, приложите ссылку на статью и укажите фрагмент текста или поведение, которое считаете неверным.
 
 Как предложить исправление или новую тему: [правила участия](CONTRIBUTING.md).
 
