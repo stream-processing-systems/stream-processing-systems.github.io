@@ -1,12 +1,10 @@
-**English** | [Русский](README.ru.md)
-
 # Stream Processing
 
 An open course on how stream processing systems are organized and how they work.
 
 Follow events from their source to a continuously updated result. Learn why time, state, and recovery matter, how Kafka fits into the system, and what happens when events arrive late or twice.
 
-**[Start learning](https://stream-processing-systems.github.io/en/course/introduction/why-stream-processing/)**
+**[Start learning](https://stream-processing-systems.github.io/introduction/why-stream-processing/)**
 
 ## Who is this for?
 
@@ -22,12 +20,12 @@ The focus is on concepts and architectural trade-offs. Connected examples follow
 
 24 articles are available. Each link opens the first article in that section.
 
-- [Introduction](https://stream-processing-systems.github.io/en/course/introduction/why-stream-processing/): when to process data as it arrives, periodically, or on demand.
-- [Fundamentals](https://stream-processing-systems.github.io/en/course/fundamentals/what-does-an-event-tell-us/): events, sources and sinks, transformations, state, and grouping by key.
-- [Time and windows](https://stream-processing-systems.github.io/en/course/time/event-time-and-processing-time/): event time, processing time, window types, watermarks, and late data.
-- [Duplicates, loss, and recovery](https://stream-processing-systems.github.io/en/course/reliability/when-an-event-arrives-twice-or-never/): delivery guarantees, checkpoints, consistent recovery, and external effects.
-- [Distributed processing and the log](https://stream-processing-systems.github.io/en/course/distribution/a-queue-or-a-log/): queues and logs, partitions, Kafka, replay, retention, and change data capture.
-- [Streams, tables, and joins](https://stream-processing-systems.github.io/en/course/tables/from-changes-to-a-current-table/): materialized views, changing reference data, stream joins, and streaming SQL.
+- [Introduction](https://stream-processing-systems.github.io/introduction/why-stream-processing/): when to process data as it arrives, periodically, or on demand.
+- [Fundamentals](https://stream-processing-systems.github.io/fundamentals/what-does-an-event-tell-us/): events, sources and sinks, transformations, state, and grouping by key.
+- [Time and windows](https://stream-processing-systems.github.io/time/event-time-and-processing-time/): event time, processing time, window types, watermarks, and late data.
+- [Duplicates, loss, and recovery](https://stream-processing-systems.github.io/reliability/when-an-event-arrives-twice-or-never/): delivery guarantees, checkpoints, consistent recovery, and external effects.
+- [Distributed processing and the log](https://stream-processing-systems.github.io/distribution/a-queue-or-a-log/): queues and logs, partitions, Kafka, replay, retention, and change data capture.
+- [Streams, tables, and joins](https://stream-processing-systems.github.io/tables/from-changes-to-a-current-table/): materialized views, changing reference data, stream joins, and streaming SQL.
 
 ### Planned
 

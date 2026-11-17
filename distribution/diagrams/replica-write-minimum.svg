@@ -1,0 +1,45 @@
+<svg viewBox="0 0 384 256" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="replica-write-minimum-title replica-write-minimum-desc">
+<title id="replica-write-minimum-title">A minimum number of in-sync replicas</title>
+<desc id="replica-write-minimum-desc">With acks=all and min.insync.replicas=2, the gateway receives an error if broker-1 is the only in-sync replica and keeps the record for a retry.</desc>
+  <style>
+    .cd-paper { fill: var(--sl-color-bg, #ffffff); }
+    .cd-name { fill: var(--sl-color-white, #18181b); font: 600 14px var(--sl-font, system-ui, sans-serif); }
+    .cd-sub { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font, system-ui, sans-serif); }
+    .cd-code { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font-mono, ui-monospace, monospace); }
+    .cd-label { fill: var(--sl-color-gray-3, #52525b); font: 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.06em; }
+    .cd-zone-label { fill: var(--sl-color-text-accent, #6366f1); font: 600 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.14em; }
+    .cd-arrow { stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1.2; }
+    .cd-arrow-head { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-zone { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-node { fill: var(--sl-color-bg, #ffffff); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-input { fill: color-mix(in srgb, var(--sl-color-gray-3, #52525b) 10%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-store { fill: color-mix(in srgb, var(--sl-color-white, #18181b) 5%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-accent { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-arrow-accent { stroke: var(--sl-color-accent, #6366f1); stroke-width: 1.2; }
+    .cd-arrow-accent-head { fill: var(--sl-color-accent, #6366f1); }
+    .cd-track { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-guide { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; stroke-dasharray: 2 4; }
+    .cd-dot { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-accent-text { fill: var(--sl-color-text-accent, #6366f1); }
+    .cd-orange { fill: color-mix(in srgb, var(--course-orange, #c2410c) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-orange, #c2410c); stroke-width: 1; }
+    .cd-orange-text { fill: var(--course-orange, #c2410c); }
+    .cd-teal { fill: color-mix(in srgb, var(--course-teal, #0f766e) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-teal, #0f766e); stroke-width: 1; }
+    .cd-teal-text { fill: var(--course-teal, #0f766e); }
+  </style>
+<defs>
+<marker id="replica-write-minimum-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="cd-arrow-head" points="0 0, 8 3, 0 6"/></marker>
+</defs>
+<line class="cd-arrow" x1="192" y1="60" x2="192" y2="100" marker-end="url(#replica-write-minimum-arrow)"/>
+<text class="cd-label" x="204" y="84">USAGE RECORD</text>
+<line class="cd-arrow" x1="192" y1="156" x2="192" y2="196" marker-end="url(#replica-write-minimum-arrow)"/>
+<text class="cd-label" x="204" y="180">ERROR</text>
+<rect class="cd-input" x="48" y="4" width="288" height="56" rx="6"/>
+<text class="cd-name" x="192" y="28" text-anchor="middle">Gateway</text>
+<text class="cd-code" x="192" y="46" text-anchor="middle">acks=all</text>
+<rect class="cd-accent" x="48" y="100" width="288" height="56" rx="6"/>
+<text class="cd-name" x="192" y="124" text-anchor="middle">Only broker-1 is in sync</text>
+<text class="cd-code" x="192" y="142" text-anchor="middle">min.insync.replicas=2</text>
+<rect class="cd-node" x="48" y="196" width="288" height="56" rx="6"/>
+<text class="cd-name" x="192" y="220" text-anchor="middle">Write refused</text>
+<text class="cd-sub" x="192" y="238" text-anchor="middle">gateway keeps record for retry</text>
+</svg>

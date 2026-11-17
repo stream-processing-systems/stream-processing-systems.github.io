@@ -1,0 +1,51 @@
+<svg viewBox="0 0 384 416" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="state-by-key-title state-by-key-desc">
+  <title id="state-by-key-title">Memory for each key</title>
+  <desc id="state-by-key-desc">Events from two orders arrive mixed together, and the processor uses each event's order ID to change only that order's row.</desc>
+  <style>
+    .cd-paper { fill: var(--sl-color-bg, #ffffff); }
+    .cd-name { fill: var(--sl-color-white, #18181b); font: 600 14px var(--sl-font, system-ui, sans-serif); }
+    .cd-sub { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font, system-ui, sans-serif); }
+    .cd-code { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font-mono, ui-monospace, monospace); }
+    .cd-label { fill: var(--sl-color-gray-3, #52525b); font: 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.06em; }
+    .cd-zone-label { fill: var(--sl-color-text-accent, #6366f1); font: 600 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.14em; }
+    .cd-arrow { stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1.2; }
+    .cd-arrow-head { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-zone { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-node { fill: var(--sl-color-bg, #ffffff); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-input { fill: color-mix(in srgb, var(--sl-color-gray-3, #52525b) 10%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-store { fill: color-mix(in srgb, var(--sl-color-white, #18181b) 5%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-accent { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-arrow-accent { stroke: var(--sl-color-accent, #6366f1); stroke-width: 1.2; }
+    .cd-arrow-accent-head { fill: var(--sl-color-accent, #6366f1); }
+    .cd-track { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-guide { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; stroke-dasharray: 2 4; }
+    .cd-dot { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-accent-text { fill: var(--sl-color-text-accent, #6366f1); }
+    .cd-orange { fill: color-mix(in srgb, var(--course-orange, #c2410c) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-orange, #c2410c); stroke-width: 1; }
+    .cd-orange-text { fill: var(--course-orange, #c2410c); }
+    .cd-teal { fill: color-mix(in srgb, var(--course-teal, #0f766e) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-teal, #0f766e); stroke-width: 1; }
+    .cd-teal-text { fill: var(--course-teal, #0f766e); }
+  </style>
+  <defs>
+    <marker id="state-by-key-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="cd-arrow-head" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="cd-zone" x="16" y="228" width="352" height="184" rx="8"/>
+  <rect class="cd-paper" x="28" y="220" width="132" height="16" rx="2"/>
+  <text class="cd-zone-label" x="36" y="232">MEMORY PER KEY</text>
+  <line class="cd-arrow" x1="192" y1="60" x2="192" y2="132" marker-end="url(#state-by-key-arrow)"/>
+  <line class="cd-arrow" x1="192" y1="188" x2="192" y2="260" marker-end="url(#state-by-key-arrow)"/>
+  <text class="cd-label" x="204" y="100">ACCEPTANCE, ORD-1042</text>
+  <text class="cd-label" x="204" y="212">KEY ORD-1042</text>
+  <rect class="cd-input" x="48" y="4" width="288" height="56" rx="6"/>
+  <text class="cd-name" x="192" y="28" text-anchor="middle">Source</text>
+  <text class="cd-sub" x="192" y="46" text-anchor="middle">events of both orders, mixed</text>
+  <rect class="cd-node" x="48" y="132" width="288" height="56" rx="6"/>
+  <text class="cd-name" x="192" y="156" text-anchor="middle">Processor</text>
+  <text class="cd-code" x="192" y="174" text-anchor="middle">key = order_id</text>
+  <rect class="cd-accent" x="48" y="260" width="288" height="56" rx="6"/>
+  <text class="cd-name" x="192" y="284" text-anchor="middle">ord-1042</text>
+  <text class="cd-sub" x="192" y="302" text-anchor="middle">waiting: yes → no</text>
+  <rect class="cd-node" x="48" y="332" width="288" height="56" rx="6"/>
+  <text class="cd-name" x="192" y="356" text-anchor="middle">ord-1337</text>
+  <text class="cd-sub" x="192" y="374" text-anchor="middle">waiting: yes, unchanged</text>
+</svg>

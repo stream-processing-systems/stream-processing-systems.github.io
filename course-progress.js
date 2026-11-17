@@ -1,6 +1,6 @@
 // Reading progress kept in this browser only (localStorage, no account):
 // new (not opened), seen (opened), done (marked as read by the reader).
-// Progress is per article and shared by its English and Russian pages.
+// Keys stay independent of the hosting base and retain existing saved progress.
 (() => {
   const storageKey = 'course-progress';
   const labels = {
@@ -15,17 +15,19 @@
   function save(progress) {
     try { localStorage.setItem(storageKey, JSON.stringify(progress)); } catch { /* storage may be off */ }
   }
-  // "/ru/course/fundamentals/x/" and "/en/course/fundamentals/x/" share "/course/fundamentals/x/".
+  const base = document.querySelector('meta[name="course-base"]')?.content ?? '/';
   function articleKey(href) {
     try {
       const { pathname } = new URL(href, location.href);
-      const match = pathname.match(/^\/(?:en|ru)(\/course\/.+)$/);
-      return match ? (match[1].endsWith('/') ? match[1] : `${match[1]}/`) : null;
+      if (!pathname.startsWith(base)) return null;
+      const slug = pathname.slice(base.length).replace(/^(?:en|ru)\//, '').replace(/^course\//, '').replace(/\/$/, '');
+      // Keep existing browser storage keys even though public URLs are shorter.
+      return slug ? `/course/${slug}/` : null;
     } catch { return null; }
   }
 
   const progress = load();
-  const currentKey = articleKey(location.href);
+  const currentKey = document.querySelector('[data-course-progress-toggle]') ? articleKey(location.href) : null;
   if (currentKey && !progress[currentKey]) {
     progress[currentKey] = 'seen';
     save(progress);

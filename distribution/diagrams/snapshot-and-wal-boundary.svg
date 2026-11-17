@@ -1,0 +1,52 @@
+<svg viewBox="0 0 384 264" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="snapshot-and-wal-boundary-title snapshot-and-wal-boundary-desc">
+<title id="snapshot-and-wal-boundary-title">A handoff without a gap</title>
+<desc id="snapshot-and-wal-boundary-desc">The snapshot describes the table at the captured WAL position and capture continues with changes after that same boundary.</desc>
+  <style>
+    .cd-paper { fill: var(--sl-color-bg, #ffffff); }
+    .cd-name { fill: var(--sl-color-white, #18181b); font: 600 14px var(--sl-font, system-ui, sans-serif); }
+    .cd-sub { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font, system-ui, sans-serif); }
+    .cd-code { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font-mono, ui-monospace, monospace); }
+    .cd-label { fill: var(--sl-color-gray-3, #52525b); font: 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.06em; }
+    .cd-zone-label { fill: var(--sl-color-text-accent, #6366f1); font: 600 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.14em; }
+    .cd-arrow { stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1.2; }
+    .cd-arrow-head { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-zone { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-node { fill: var(--sl-color-bg, #ffffff); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-input { fill: color-mix(in srgb, var(--sl-color-gray-3, #52525b) 10%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-store { fill: color-mix(in srgb, var(--sl-color-white, #18181b) 5%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-accent { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-arrow-accent { stroke: var(--sl-color-accent, #6366f1); stroke-width: 1.2; }
+    .cd-arrow-accent-head { fill: var(--sl-color-accent, #6366f1); }
+    .cd-track { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-guide { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; stroke-dasharray: 2 4; }
+    .cd-dot { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-accent-text { fill: var(--sl-color-text-accent, #6366f1); }
+    .cd-orange { fill: color-mix(in srgb, var(--course-orange, #c2410c) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-orange, #c2410c); stroke-width: 1; }
+    .cd-orange-text { fill: var(--course-orange, #c2410c); }
+    .cd-teal { fill: color-mix(in srgb, var(--course-teal, #0f766e) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-teal, #0f766e); stroke-width: 1; }
+    .cd-teal-text { fill: var(--course-teal, #0f766e); }
+  </style>
+<defs>
+<marker id="snapshot-and-wal-boundary-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="cd-arrow-head" points="0 0, 8 3, 0 6"/></marker>
+</defs>
+<line class="cd-arrow-accent" x1="248" y1="24" x2="248" y2="216"/>
+<text class="cd-label cd-accent-text" x="244" y="16" text-anchor="end">CAPTURE POSITION</text>
+<text class="cd-name" x="16" y="52">Database</text>
+<text class="cd-sub" x="16" y="70">state at the boundary</text>
+<line class="cd-track" x1="200" y1="60" x2="368" y2="60"/>
+<rect class="cd-store" x="200" y="52" width="48" height="16" rx="4"/>
+<circle class="cd-dot" cx="296" cy="60" r="4"/>
+<circle class="cd-dot" cx="344" cy="60" r="4"/>
+<text class="cd-name" x="16" y="116">Snapshot</text>
+<text class="cd-sub" x="16" y="134">rows at the boundary</text>
+<line class="cd-track" x1="200" y1="124" x2="368" y2="124"/>
+<rect class="cd-accent" x="200" y="116" width="48" height="16" rx="4"/>
+<text class="cd-name" x="16" y="180">WAL changes</text>
+<text class="cd-sub" x="16" y="198">read from the boundary</text>
+<line class="cd-track" x1="200" y1="188" x2="368" y2="188"/>
+<line class="cd-arrow" x1="248" y1="172" x2="364" y2="172" marker-end="url(#snapshot-and-wal-boundary-arrow)"/>
+<circle class="cd-dot" cx="296" cy="188" r="4"/>
+<circle class="cd-dot" cx="344" cy="188" r="4"/>
+<line class="cd-arrow" x1="200" y1="236" x2="364" y2="236" marker-end="url(#snapshot-and-wal-boundary-arrow)"/>
+<text class="cd-label" x="368" y="256" text-anchor="end">WAL POSITION</text>
+</svg>

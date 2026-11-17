@@ -1,0 +1,58 @@
+<svg viewBox="0 0 384 188" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="versions-on-the-page-title versions-on-the-page-desc">
+  <title id="versions-on-the-page-title">A repeated result and a new version</title>
+  <desc id="versions-on-the-page-desc">The processor sends 2,000 as version 3 and 2,500 as version 4; after a restart it sends both again, and the usage page ignores the repeated version 3 and keeps showing 2,500.</desc>
+  <style>
+    .cd-paper { fill: var(--sl-color-bg, #ffffff); }
+    .cd-name { fill: var(--sl-color-white, #18181b); font: 600 14px var(--sl-font, system-ui, sans-serif); }
+    .cd-sub { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font, system-ui, sans-serif); }
+    .cd-code { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font-mono, ui-monospace, monospace); }
+    .cd-label { fill: var(--sl-color-gray-3, #52525b); font: 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.06em; }
+    .cd-zone-label { fill: var(--sl-color-text-accent, #6366f1); font: 600 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.14em; }
+    .cd-arrow { stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1.2; }
+    .cd-arrow-head { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-zone { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-node { fill: var(--sl-color-bg, #ffffff); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-input { fill: color-mix(in srgb, var(--sl-color-gray-3, #52525b) 10%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-store { fill: color-mix(in srgb, var(--sl-color-white, #18181b) 5%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-accent { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-arrow-accent { stroke: var(--sl-color-accent, #6366f1); stroke-width: 1.2; }
+    .cd-arrow-accent-head { fill: var(--sl-color-accent, #6366f1); }
+    .cd-track { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-guide { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; stroke-dasharray: 2 4; }
+    .cd-dot { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-accent-text { fill: var(--sl-color-text-accent, #6366f1); }
+    .cd-orange { fill: color-mix(in srgb, var(--course-orange, #c2410c) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-orange, #c2410c); stroke-width: 1; }
+    .cd-orange-text { fill: var(--course-orange, #c2410c); }
+    .cd-teal { fill: color-mix(in srgb, var(--course-teal, #0f766e) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-teal, #0f766e); stroke-width: 1; }
+    .cd-teal-text { fill: var(--course-teal, #0f766e); }
+  </style>
+  <defs>
+    <marker id="versions-on-the-page-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="cd-arrow-head" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <line class="cd-arrow-accent" x1="284" y1="20" x2="284" y2="140"/>
+  <text class="cd-label cd-accent-text" x="280" y="12" text-anchor="end">RESTART</text>
+  <text class="cd-name" x="16" y="52">Sent totals</text>
+  <text class="cd-sub" x="16" y="70">version in the square</text>
+  <line class="cd-track" x1="200" y1="60" x2="368" y2="60"/>
+  <text class="cd-code" x="212" y="44" text-anchor="middle">2,000</text>
+  <rect class="cd-store" x="204" y="52" width="16" height="16" rx="4"/>
+  <text class="cd-code" x="212" y="64" text-anchor="middle">3</text>
+  <text class="cd-code" x="260" y="44" text-anchor="middle">2,500</text>
+  <rect class="cd-store" x="252" y="52" width="16" height="16" rx="4"/>
+  <text class="cd-code" x="260" y="64" text-anchor="middle">4</text>
+  <text class="cd-code" x="308" y="44" text-anchor="middle">2,000</text>
+  <rect class="cd-store" x="300" y="52" width="16" height="16" rx="4"/>
+  <text class="cd-code" x="308" y="64" text-anchor="middle">3</text>
+  <text class="cd-code" x="356" y="44" text-anchor="middle">2,500</text>
+  <rect class="cd-store" x="348" y="52" width="16" height="16" rx="4"/>
+  <text class="cd-code" x="356" y="64" text-anchor="middle">4</text>
+  <text class="cd-name" x="16" y="116">Usage page</text>
+  <text class="cd-sub" x="16" y="134">keeps the highest version</text>
+  <line class="cd-track" x1="200" y1="124" x2="368" y2="124"/>
+  <rect class="cd-store" x="212" y="116" width="48" height="16" rx="4"/>
+  <text class="cd-code" x="236" y="128" text-anchor="middle">2,000</text>
+  <rect class="cd-store" x="260" y="116" width="108" height="16" rx="4"/>
+  <text class="cd-code" x="316" y="128" text-anchor="middle">2,500</text>
+  <line class="cd-arrow" x1="200" y1="160" x2="364" y2="160" marker-end="url(#versions-on-the-page-arrow)"/>
+  <text class="cd-label" x="368" y="180" text-anchor="end">TIME</text>
+</svg>

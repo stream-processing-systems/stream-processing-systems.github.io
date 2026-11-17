@@ -1,0 +1,54 @@
+<svg viewBox="0 0 384 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="waiting-on-both-sides-title waiting-on-both-sides-desc">
+  <title id="waiting-on-both-sides-title">Keep both sides while waiting</title>
+  <desc id="waiting-on-both-sides-desc">The completion of r-201 waits for its start between arrivals two and three, while the start of r-202 waits for its completion between arrivals one and four.</desc>
+  <style>
+    .cd-paper { fill: var(--sl-color-bg, #ffffff); }
+    .cd-name { fill: var(--sl-color-white, #18181b); font: 600 14px var(--sl-font, system-ui, sans-serif); }
+    .cd-sub { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font, system-ui, sans-serif); }
+    .cd-code { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font-mono, ui-monospace, monospace); }
+    .cd-label { fill: var(--sl-color-gray-3, #52525b); font: 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.06em; }
+    .cd-zone-label { fill: var(--sl-color-text-accent, #6366f1); font: 600 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.14em; }
+    .cd-arrow { stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1.2; }
+    .cd-arrow-head { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-zone { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-node { fill: var(--sl-color-bg, #ffffff); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-input { fill: color-mix(in srgb, var(--sl-color-gray-3, #52525b) 10%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-store { fill: color-mix(in srgb, var(--sl-color-white, #18181b) 5%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-accent { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-arrow-accent { stroke: var(--sl-color-accent, #6366f1); stroke-width: 1.2; }
+    .cd-arrow-accent-head { fill: var(--sl-color-accent, #6366f1); }
+    .cd-track { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-guide { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; stroke-dasharray: 2 4; }
+    .cd-dot { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-accent-text { fill: var(--sl-color-text-accent, #6366f1); }
+    .cd-orange { fill: color-mix(in srgb, var(--course-orange, #c2410c) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-orange, #c2410c); stroke-width: 1; }
+    .cd-orange-text { fill: var(--course-orange, #c2410c); }
+    .cd-teal { fill: color-mix(in srgb, var(--course-teal, #0f766e) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-teal, #0f766e); stroke-width: 1; }
+    .cd-teal-text { fill: var(--course-teal, #0f766e); }
+  </style>
+  <defs>
+    <marker id="waiting-on-both-sides-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="cd-arrow-head" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <line class="cd-track" x1="200" y1="60" x2="368" y2="60"/>
+  <line class="cd-track" x1="200" y1="124" x2="368" y2="124"/>
+  <rect class="cd-accent" x="256" y="52" width="48" height="16" rx="4"/>
+  <rect class="cd-store" x="208" y="116" width="144" height="16" rx="4"/>
+  <text class="cd-name" x="16" y="52">r-201</text>
+  <text class="cd-sub" x="16" y="70">waiting for start</text>
+  <text class="cd-name" x="16" y="116">r-202</text>
+  <text class="cd-sub" x="16" y="134">waiting for completion</text>
+  <circle class="cd-dot" cx="256" cy="60" r="4"/>
+  <circle class="cd-dot" cx="304" cy="60" r="4"/>
+  <circle class="cd-dot" cx="208" cy="124" r="4"/>
+  <circle class="cd-dot" cx="352" cy="124" r="4"/>
+  <text class="cd-sub" x="256" y="44" text-anchor="middle">completion</text>
+  <text class="cd-sub" x="304" y="88" text-anchor="middle">start</text>
+  <text class="cd-sub" x="208" y="108" text-anchor="middle">start</text>
+  <text class="cd-sub" x="368" y="152" text-anchor="end">completion</text>
+  <line class="cd-arrow" x1="200" y1="176" x2="364" y2="176" marker-end="url(#waiting-on-both-sides-arrow)"/>
+  <text class="cd-code" x="208" y="192" text-anchor="middle">1</text>
+  <text class="cd-code" x="256" y="192" text-anchor="middle">2</text>
+  <text class="cd-code" x="304" y="192" text-anchor="middle">3</text>
+  <text class="cd-code" x="352" y="192" text-anchor="middle">4</text>
+  <text class="cd-label" x="368" y="216" text-anchor="end">ARRIVAL ORDER</text>
+</svg>

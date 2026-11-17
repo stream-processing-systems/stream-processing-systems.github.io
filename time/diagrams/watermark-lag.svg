@@ -1,0 +1,50 @@
+<svg viewBox="0 0 384 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="watermark-lag-title watermark-lag-desc">
+  <title id="watermark-lag-title">The watermark trails the latest event time</title>
+  <desc id="watermark-lag-desc">By 09:25 the latest reading is from 09:24, so with a two-minute allowance the watermark stands at 09:22, and the reading from 09:16 that arrives now falls behind it.</desc>
+  <style>
+    .cd-paper { fill: var(--sl-color-bg, #ffffff); }
+    .cd-name { fill: var(--sl-color-white, #18181b); font: 600 14px var(--sl-font, system-ui, sans-serif); }
+    .cd-sub { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font, system-ui, sans-serif); }
+    .cd-code { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font-mono, ui-monospace, monospace); }
+    .cd-label { fill: var(--sl-color-gray-3, #52525b); font: 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.06em; }
+    .cd-zone-label { fill: var(--sl-color-text-accent, #6366f1); font: 600 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.14em; }
+    .cd-arrow { stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1.2; }
+    .cd-arrow-head { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-zone { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-node { fill: var(--sl-color-bg, #ffffff); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-input { fill: color-mix(in srgb, var(--sl-color-gray-3, #52525b) 10%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-store { fill: color-mix(in srgb, var(--sl-color-white, #18181b) 5%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-accent { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-arrow-accent { stroke: var(--sl-color-accent, #6366f1); stroke-width: 1.2; }
+    .cd-arrow-accent-head { fill: var(--sl-color-accent, #6366f1); }
+    .cd-track { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-guide { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; stroke-dasharray: 2 4; }
+    .cd-dot { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-accent-text { fill: var(--sl-color-text-accent, #6366f1); }
+    .cd-orange { fill: color-mix(in srgb, var(--course-orange, #c2410c) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-orange, #c2410c); stroke-width: 1; }
+    .cd-orange-text { fill: var(--course-orange, #c2410c); }
+    .cd-teal { fill: color-mix(in srgb, var(--course-teal, #0f766e) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-teal, #0f766e); stroke-width: 1; }
+    .cd-teal-text { fill: var(--course-teal, #0f766e); }
+  </style>
+  <defs>
+    <marker id="watermark-lag-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="cd-arrow-head" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <line class="cd-arrow-accent" x1="328" y1="20" x2="328" y2="128"/>
+  <text class="cd-label cd-accent-text" x="324" y="12" text-anchor="end">WATERMARK 09:22</text>
+  <text class="cd-name" x="16" y="44">Readings received</text>
+  <text class="cd-sub" x="16" y="62">latest from 09:24</text>
+  <line class="cd-track" x1="200" y1="52" x2="368" y2="52"/>
+  <circle class="cd-dot" cx="224" cy="52" r="4"/>
+  <circle class="cd-dot" cx="296" cy="52" r="4"/>
+  <circle class="cd-dot" cx="320" cy="52" r="4"/>
+  <circle class="cd-dot" cx="344" cy="52" r="4"/>
+  <text class="cd-name" x="16" y="108">Late reading</text>
+  <text class="cd-sub" x="16" y="126">from 09:16</text>
+  <line class="cd-track" x1="200" y1="116" x2="368" y2="116"/>
+  <circle class="cd-dot" cx="280" cy="116" r="4"/>
+  <line class="cd-arrow" x1="200" y1="152" x2="364" y2="152" marker-end="url(#watermark-lag-arrow)"/>
+  <text class="cd-code" x="224" y="168" text-anchor="middle">09:09</text>
+  <text class="cd-code" x="280" y="168" text-anchor="middle">09:16</text>
+  <text class="cd-code" x="344" y="168" text-anchor="middle">09:24</text>
+  <text class="cd-label" x="368" y="188" text-anchor="end">EVENT TIME</text>
+</svg>
