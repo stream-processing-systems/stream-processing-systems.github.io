@@ -1,0 +1,58 @@
+<svg viewBox="0 0 384 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="calculated-and-visible-totals-title calculated-and-visible-totals-desc">
+  <title id="calculated-and-visible-totals-title">Calculated and visible totals</title>
+  <desc id="calculated-and-visible-totals-desc">One possible sequence has four calculated totals for acme, with only 1,400 and 2,500 reaching the usage page.</desc>
+  <style>
+    .cd-paper { fill: var(--sl-color-bg, #ffffff); }
+    .cd-name { fill: var(--sl-color-white, #18181b); font: 600 14px var(--sl-font, system-ui, sans-serif); }
+    .cd-sub { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font, system-ui, sans-serif); }
+    .cd-code { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font-mono, ui-monospace, monospace); }
+    .cd-label { fill: var(--sl-color-gray-3, #52525b); font: 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.06em; }
+    .cd-zone-label { fill: var(--sl-color-text-accent, #6366f1); font: 600 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.14em; }
+    .cd-arrow { stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1.2; }
+    .cd-arrow-head { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-zone { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-node { fill: var(--sl-color-bg, #ffffff); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-input { fill: color-mix(in srgb, var(--sl-color-gray-3, #52525b) 10%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-store { fill: color-mix(in srgb, var(--sl-color-white, #18181b) 5%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-accent { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-arrow-accent { stroke: var(--sl-color-accent, #6366f1); stroke-width: 1.2; }
+    .cd-arrow-accent-head { fill: var(--sl-color-accent, #6366f1); }
+    .cd-track { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-guide { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; stroke-dasharray: 2 4; }
+    .cd-dot { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-accent-text { fill: var(--sl-color-text-accent, #6366f1); }
+    .cd-orange { fill: color-mix(in srgb, var(--course-orange, #c2410c) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-orange, #c2410c); stroke-width: 1; }
+    .cd-orange-text { fill: var(--course-orange, #c2410c); }
+    .cd-teal { fill: color-mix(in srgb, var(--course-teal, #0f766e) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-teal, #0f766e); stroke-width: 1; }
+    .cd-teal-text { fill: var(--course-teal, #0f766e); }
+  </style>
+  <defs>
+    <marker id="calculated-and-visible-totals-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="cd-arrow-head" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <line class="cd-guide" x1="204" y1="44" x2="204" y2="108"/>
+  <line class="cd-guide" x1="252" y1="44" x2="252" y2="108"/>
+  <line class="cd-guide" x1="300" y1="44" x2="300" y2="108"/>
+  <line class="cd-guide" x1="348" y1="44" x2="348" y2="108"/>
+  <line class="cd-track" x1="200" y1="44" x2="368" y2="44"/>
+  <line class="cd-track" x1="200" y1="108" x2="368" y2="108"/>
+  <text class="cd-name" x="16" y="36" text-anchor="start">Calculated total</text>
+  <text class="cd-code" x="16" y="56" text-anchor="start">acme</text>
+  <text class="cd-name" x="16" y="100" text-anchor="start">Usage page updates</text>
+  <text class="cd-code" x="16" y="120" text-anchor="start">acme</text>
+  <rect class="cd-node" x="196" y="36" width="16" height="16" rx="4"/>
+  <text class="cd-code" x="204" y="28" text-anchor="middle">1,000</text>
+  <rect class="cd-node" x="244" y="36" width="16" height="16" rx="4"/>
+  <text class="cd-code" x="252" y="28" text-anchor="middle">1,400</text>
+  <rect class="cd-node" x="292" y="36" width="16" height="16" rx="4"/>
+  <text class="cd-code" x="300" y="28" text-anchor="middle">2,000</text>
+  <rect class="cd-node" x="340" y="36" width="16" height="16" rx="4"/>
+  <text class="cd-code" x="348" y="28" text-anchor="middle">2,500</text>
+  <rect class="cd-paper" x="228" y="80" width="48" height="16" rx="0"/>
+  <rect class="cd-accent" x="244" y="100" width="16" height="16" rx="4"/>
+  <text class="cd-code" x="252" y="92" text-anchor="middle">1,400</text>
+  <rect class="cd-paper" x="324" y="80" width="48" height="16" rx="0"/>
+  <rect class="cd-accent" x="340" y="100" width="16" height="16" rx="4"/>
+  <text class="cd-code" x="348" y="92" text-anchor="middle">2,500</text>
+  <line class="cd-arrow" x1="200" y1="140" x2="364" y2="140" marker-end="url(#calculated-and-visible-totals-arrow)"/>
+  <text class="cd-label" x="368" y="160" text-anchor="end">PROCESSING ORDER</text>
+</svg>

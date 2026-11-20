@@ -45,3 +45,10 @@ Read the articles in order: each one builds on the ones before it. Each link is 
 - [22. Joining events with changing reference data](https://stream-processing-systems.github.io/tables/joining-events-with-changing-reference-data.md): How a join attaches a plan to a usage event, why current and historical prices give different answers, and how time, version history, and input progress determine the result.
 - [23. Joining two streams in time](https://stream-processing-systems.github.io/tables/joining-two-streams-in-time.md): How a key and a time interval match events from two streams, why either event may need to wait, and when an unmatched record can be reported.
 - [24. A query that keeps updating](https://stream-processing-systems.github.io/tables/a-query-that-keeps-updating.md): How Streaming SQL maintains a changing result table, how inserts, replacements, and retractions affect a sum, and which state and output choices remain behind the query.
+
+## Implementations and comparison
+
+- [25. Comparing stream processing implementations](https://stream-processing-systems.github.io/implementations/comparing-stream-processing-implementations.md): See how Kafka Streams, Flink, and Spark Structured Streaming maintain the same total and when to choose each one.
+- [26. Running totals in Kafka Streams](https://stream-processing-systems.github.io/implementations/running-totals-in-kafka-streams.md): Follow a keyed sum from a Kafka input topic to a KTable and an output topic, then trace the state and offsets used for recovery.
+- [27. Running totals in Flink](https://stream-processing-systems.github.io/implementations/running-totals-in-flink.md): Follow a keyed DataStream reduction and see how Flink aligns checkpoint barriers across input channels.
+- [28. Running totals in Spark Structured Streaming](https://stream-processing-systems.github.io/implementations/running-totals-in-spark-structured-streaming.md): Follow a grouped sum across micro-batches, then see how Spark's output modes and checkpoint affect the result a receiver sees.
