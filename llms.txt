@@ -52,3 +52,9 @@ Read the articles in order: each one builds on the ones before it. Each link is 
 - [26. Running totals in Kafka Streams](https://stream-processing-systems.github.io/implementations/running-totals-in-kafka-streams.md): Follow a keyed sum from a Kafka input topic to a KTable and an output topic, then trace the state and offsets used for recovery.
 - [27. Running totals in Flink](https://stream-processing-systems.github.io/implementations/running-totals-in-flink.md): Follow a keyed DataStream reduction and see how Flink aligns checkpoint barriers across input channels.
 - [28. Running totals in Spark Structured Streaming](https://stream-processing-systems.github.io/implementations/running-totals-in-spark-structured-streaming.md): Follow a grouped sum across micro-batches, then see how Spark's output modes and checkpoint affect the result a receiver sees.
+
+## Event contracts and changes
+
+- [29. Event contracts](https://stream-processing-systems.github.io/contracts/event-contracts.md): Define what a record reports, what its fields mean, and how readers can use it.
+- [30. Schema evolution and compatibility](https://stream-processing-systems.github.io/contracts/schema-evolution-and-compatibility.md): Check who can read old and new records, and whether the results keep their meaning.
+- [31. When a record cannot be processed](https://stream-processing-systems.github.io/contracts/when-a-record-cannot-be-processed.md): Decide when to retry, stop, or save a failed record for repair before resuming the stream.
