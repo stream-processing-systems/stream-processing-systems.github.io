@@ -63,3 +63,10 @@ Read the articles in order: each one builds on the ones before it. Each link is 
 
 - [32. Reading a live result](https://stream-processing-systems.github.io/serving/reading-a-live-result.md): Choose how to serve a streaming result and show what its value includes and how fresh it is.
 - [33. Acting on a streaming result](https://stream-processing-systems.github.io/serving/acting-on-a-streaming-result.md): Use a streaming estimate for a warning and see what it takes to enforce a strict limit under concurrent requests.
+
+## Operating a stream processing system
+
+- [34. When the stream outruns the processor](https://stream-processing-systems.github.io/operations/when-the-stream-outruns-the-processor.md): Explain why unfinished work grows, where it waits, and which changes let a streaming system catch up.
+- [35. Scaling a skewed workload](https://stream-processing-systems.github.io/operations/scaling-a-skewed-workload.md): Find which work another worker can take and see when partial totals can spread a busy key across workers.
+- [36. Observing a streaming system](https://stream-processing-systems.github.io/operations/observing-a-streaming-system.md): Trace a missing update from its producer to the reader and tell what lag, freshness, and checkpoint measurements cover.
+- [37. Restoring and catching up after a failure](https://stream-processing-systems.github.io/operations/restoring-and-catching-up-after-a-failure.md): Choose a recoverable starting point, estimate when the backlog can drain, and publish a rebuilt result safely.

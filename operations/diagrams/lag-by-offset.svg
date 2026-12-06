@@ -1,0 +1,50 @@
+<svg viewBox="0 0 384 148" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="lag-by-offset-title lag-by-offset-desc">
+  <title id="lag-by-offset-title">Read lag at a named boundary</title>
+  <desc id="lag-by-offset-desc">The committed next offset is 200 positions behind the limit of the readable range, while the next fetch position is 20 behind.</desc>
+  <style>
+    .cd-paper { fill: var(--sl-color-bg, #ffffff); }
+    .cd-name { fill: var(--sl-color-white, #18181b); font: 600 14px var(--sl-font, system-ui, sans-serif); }
+    .cd-sub { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font, system-ui, sans-serif); }
+    .cd-code { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font-mono, ui-monospace, monospace); }
+    .cd-label { fill: var(--sl-color-gray-3, #52525b); font: 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.06em; }
+    .cd-zone-label { fill: var(--sl-color-text-accent, #6366f1); font: 600 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.14em; }
+    .cd-arrow { stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1.2; }
+    .cd-arrow-head { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-zone { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-node { fill: var(--sl-color-bg, #ffffff); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-input { fill: color-mix(in srgb, var(--sl-color-gray-3, #52525b) 10%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-store { fill: color-mix(in srgb, var(--sl-color-white, #18181b) 5%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-accent { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-arrow-accent { stroke: var(--sl-color-accent, #6366f1); stroke-width: 1.2; }
+    .cd-arrow-accent-head { fill: var(--sl-color-accent, #6366f1); }
+    .cd-track { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-guide { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; stroke-dasharray: 2 4; }
+    .cd-dot { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-accent-text { fill: var(--sl-color-text-accent, #6366f1); }
+    .cd-orange { fill: color-mix(in srgb, var(--course-orange, #c2410c) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-orange, #c2410c); stroke-width: 1; }
+    .cd-orange-text { fill: var(--course-orange, #c2410c); }
+    .cd-teal { fill: color-mix(in srgb, var(--course-teal, #0f766e) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-teal, #0f766e); stroke-width: 1; }
+    .cd-teal-text { fill: var(--course-teal, #0f766e); }
+  </style>
+  <defs>
+    <marker id="lag-by-offset-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="cd-arrow-head" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <line class="cd-arrow-accent" x1="48" y1="28" x2="336" y2="28"/>
+  <line class="cd-arrow-accent" x1="48" y1="24" x2="48" y2="32"/>
+  <line class="cd-arrow-accent" x1="336" y1="24" x2="336" y2="32"/>
+  <text class="cd-label cd-accent-text" x="192" y="16" text-anchor="middle">LAG: 200 OFFSETS</text>
+  <line class="cd-guide" x1="48" y1="32" x2="48" y2="72"/>
+  <line class="cd-guide" x1="336" y1="32" x2="336" y2="72"/>
+  <line class="cd-arrow" x1="24" y1="76" x2="364" y2="76" marker-end="url(#lag-by-offset-arrow)"/>
+  <line class="cd-guide" x1="308" y1="80" x2="308" y2="112"/>
+  <circle class="cd-dot" cx="48" cy="76" r="4"/>
+  <circle class="cd-dot" cx="308" cy="76" r="4"/>
+  <line class="cd-arrow" x1="336" y1="72" x2="336" y2="84"/>
+  <text class="cd-sub" x="48" y="100" text-anchor="start">Committed next offset</text>
+  <text class="cd-code" x="48" y="116" text-anchor="start">1,000</text>
+  <text class="cd-sub" x="328" y="52" text-anchor="end">Read limit (exclusive)</text>
+  <text class="cd-code" x="328" y="68" text-anchor="end">1,200</text>
+  <text class="cd-sub" x="308" y="124" text-anchor="end">Next fetch offset</text>
+  <text class="cd-code" x="308" y="140" text-anchor="end">1,180</text>
+  <text class="cd-label" x="368" y="100" text-anchor="end">OFFSET</text>
+</svg>
