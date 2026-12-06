@@ -1,0 +1,57 @@
+<svg viewBox="0 0 384 232" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="two-checks-one-balance-title two-checks-one-balance-desc">
+  <title id="two-checks-one-balance-title">Two requests can read the same remaining allowance</title>
+  <desc id="two-checks-one-balance-desc">Both requests read five credits before either spends one. The total rises first to six and then to seven.</desc>
+  <style>
+    .cd-paper { fill: var(--sl-color-bg, #ffffff); }
+    .cd-name { fill: var(--sl-color-white, #18181b); font: 600 14px var(--sl-font, system-ui, sans-serif); }
+    .cd-sub { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font, system-ui, sans-serif); }
+    .cd-code { fill: var(--sl-color-gray-3, #52525b); font: 12px var(--sl-font-mono, ui-monospace, monospace); }
+    .cd-label { fill: var(--sl-color-gray-3, #52525b); font: 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.06em; }
+    .cd-zone-label { fill: var(--sl-color-text-accent, #6366f1); font: 600 11px var(--sl-font-mono, ui-monospace, monospace); letter-spacing: 0.14em; }
+    .cd-arrow { stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1.2; }
+    .cd-arrow-head { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-zone { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-node { fill: var(--sl-color-bg, #ffffff); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-input { fill: color-mix(in srgb, var(--sl-color-gray-3, #52525b) 10%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-store { fill: color-mix(in srgb, var(--sl-color-white, #18181b) 5%, var(--sl-color-bg, #ffffff)); stroke: var(--sl-color-gray-3, #52525b); stroke-width: 1; }
+    .cd-accent { fill: var(--sl-color-accent-low, #eef0fe); stroke: var(--sl-color-accent, #6366f1); stroke-width: 1; }
+    .cd-arrow-accent { stroke: var(--sl-color-accent, #6366f1); stroke-width: 1.2; }
+    .cd-arrow-accent-head { fill: var(--sl-color-accent, #6366f1); }
+    .cd-track { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; }
+    .cd-guide { stroke: var(--sl-color-gray-4, #a1a1aa); stroke-width: 1; stroke-dasharray: 2 4; }
+    .cd-dot { fill: var(--sl-color-gray-3, #52525b); }
+    .cd-accent-text { fill: var(--sl-color-text-accent, #6366f1); }
+    .cd-orange { fill: color-mix(in srgb, var(--course-orange, #c2410c) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-orange, #c2410c); stroke-width: 1; }
+    .cd-orange-text { fill: var(--course-orange, #c2410c); }
+    .cd-teal { fill: color-mix(in srgb, var(--course-teal, #0f766e) 12%, var(--sl-color-bg, #ffffff)); stroke: var(--course-teal, #0f766e); stroke-width: 1; }
+    .cd-teal-text { fill: var(--course-teal, #0f766e); }
+  </style>
+  <defs>
+    <marker id="two-checks-one-balance-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="cd-arrow-head" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <line class="cd-guide" x1="288" y1="44" x2="288" y2="172"/>
+  <line class="cd-guide" x1="332" y1="108" x2="332" y2="172"/>
+  <line class="cd-track" x1="176" y1="44" x2="368" y2="44"/>
+  <line class="cd-track" x1="176" y1="108" x2="368" y2="108"/>
+  <line class="cd-track" x1="176" y1="172" x2="368" y2="172"/>
+  <text class="cd-name" x="16" y="48" text-anchor="start">Request A</text>
+  <text class="cd-name" x="16" y="112" text-anchor="start">Request B</text>
+  <text class="cd-name" x="16" y="176" text-anchor="start">Actual usage</text>
+  <text class="cd-sub" x="16" y="192" text-anchor="start">credits</text>
+  <text class="cd-code" x="192" y="32" text-anchor="middle">Read 5</text>
+  <circle class="cd-dot" cx="192" cy="44" r="4"/>
+  <text class="cd-code" x="288" y="32" text-anchor="middle">Use 1</text>
+  <circle class="cd-dot" cx="288" cy="44" r="4"/>
+  <text class="cd-code" x="224" y="96" text-anchor="middle">Read 5</text>
+  <circle class="cd-dot" cx="224" cy="108" r="4"/>
+  <text class="cd-code" x="332" y="96" text-anchor="middle">Use 1</text>
+  <circle class="cd-dot" cx="332" cy="108" r="4"/>
+  <rect class="cd-store" x="176" y="164" width="112" height="16" rx="4"/>
+  <text class="cd-code" x="232" y="176" text-anchor="middle">5</text>
+  <rect class="cd-store" x="288" y="164" width="44" height="16" rx="4"/>
+  <text class="cd-code" x="310" y="176" text-anchor="middle">6</text>
+  <rect class="cd-orange" x="332" y="164" width="36" height="16" rx="4"/>
+  <text class="cd-code" x="350" y="176" text-anchor="middle">7</text>
+  <line class="cd-arrow" x1="176" y1="204" x2="368" y2="204" marker-end="url(#two-checks-one-balance-arrow)"/>
+  <text class="cd-label" x="368" y="224" text-anchor="end">ORDER OF EVENTS</text>
+</svg>

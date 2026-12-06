@@ -58,3 +58,8 @@ Read the articles in order: each one builds on the ones before it. Each link is 
 - [29. Event contracts](https://stream-processing-systems.github.io/contracts/event-contracts.md): Define what a record reports, what its fields mean, and how readers can use it.
 - [30. Schema evolution and compatibility](https://stream-processing-systems.github.io/contracts/schema-evolution-and-compatibility.md): Check who can read old and new records, and whether the results keep their meaning.
 - [31. When a record cannot be processed](https://stream-processing-systems.github.io/contracts/when-a-record-cannot-be-processed.md): Decide when to retry, stop, or save a failed record for repair before resuming the stream.
+
+## Using the results
+
+- [32. Reading a live result](https://stream-processing-systems.github.io/serving/reading-a-live-result.md): Choose how to serve a streaming result and show what its value includes and how fresh it is.
+- [33. Acting on a streaming result](https://stream-processing-systems.github.io/serving/acting-on-a-streaming-result.md): Use a streaming estimate for a warning and see what it takes to enforce a strict limit under concurrent requests.
