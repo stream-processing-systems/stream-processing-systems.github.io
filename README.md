@@ -18,7 +18,7 @@ The focus is on concepts and architectural trade-offs. Connected examples follow
 
 ### Published
 
-24 articles are available. Each link opens the first article in that section.
+37 articles are available. Each link opens the first article in that section.
 
 - [Introduction](https://stream-processing-systems.github.io/introduction/why-stream-processing/): when to process data as it arrives, periodically, or on demand.
 - [Fundamentals](https://stream-processing-systems.github.io/fundamentals/what-does-an-event-tell-us/): events, sources and sinks, transformations, state, and grouping by key.
@@ -26,13 +26,13 @@ The focus is on concepts and architectural trade-offs. Connected examples follow
 - [Duplicates, loss, and recovery](https://stream-processing-systems.github.io/reliability/when-an-event-arrives-twice-or-never/): delivery guarantees, checkpoints, consistent recovery, and external effects.
 - [Distributed processing and the log](https://stream-processing-systems.github.io/distribution/a-queue-or-a-log/): queues and logs, partitions, Kafka, replay, retention, and change data capture.
 - [Streams, tables, and joins](https://stream-processing-systems.github.io/tables/from-changes-to-a-current-table/): materialized views, changing reference data, stream joins, and streaming SQL.
+- [Implementations and comparison](https://stream-processing-systems.github.io/implementations/comparing-stream-processing-implementations/): Kafka Streams, Flink, and Spark Structured Streaming.
+- [Event contracts and changes](https://stream-processing-systems.github.io/contracts/event-contracts/): event contracts, schema compatibility, and records that cannot be processed.
+- [Using the results](https://stream-processing-systems.github.io/serving/reading-a-live-result/): reading live results and acting on them.
+- [Operating a stream processing system](https://stream-processing-systems.github.io/operations/when-the-stream-outruns-the-processor/): overload, skew, observability, and recovery.
 
 ### Planned
 
-- Implementations and comparison: the same computation in Kafka Streams, Flink, and Spark Structured Streaming.
-- Event contracts and evolution: schema compatibility and events that cannot be processed.
-- Using results: views for reading and automated actions.
-- Operations: overload, data skew, scaling, observability, and recovery.
 - The whole system: tracing the data path and revisiting architectural decisions.
 
 ## Errors and questions
