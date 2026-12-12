@@ -70,3 +70,7 @@ Read the articles in order: each one builds on the ones before it. Each link is 
 - [35. Scaling a skewed workload](https://stream-processing-systems.github.io/operations/scaling-a-skewed-workload.md): Find which work another worker can take and see when partial totals can spread a busy key across workers.
 - [36. Observing a streaming system](https://stream-processing-systems.github.io/operations/observing-a-streaming-system.md): Trace a missing update from its producer to the reader and tell what lag, freshness, and checkpoint measurements cover.
 - [37. Restoring and catching up after a failure](https://stream-processing-systems.github.io/operations/restoring-and-catching-up-after-a-failure.md): Choose a recoverable starting point, estimate when the backlog can drain, and publish a rebuilt result safely.
+
+## The complete streaming system
+
+- [38. Following one system from event to result](https://stream-processing-systems.github.io/whole-system/following-one-system-from-event-to-result.md): Follow a delayed usage record through pricing, the dashboard, and recovery. See which decisions use the estimate and which depend on the allowance balance.

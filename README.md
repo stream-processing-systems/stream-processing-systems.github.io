@@ -16,9 +16,7 @@ The focus is on concepts and architectural trade-offs. Connected examples follow
 
 ## Course outline
 
-### Published
-
-37 articles are available. Each link opens the first article in that section.
+The course has 38 articles in 11 sections. Each link opens the first article in its section.
 
 - [Introduction](https://stream-processing-systems.github.io/introduction/why-stream-processing/): when to process data as it arrives, periodically, or on demand.
 - [Fundamentals](https://stream-processing-systems.github.io/fundamentals/what-does-an-event-tell-us/): events, sources and sinks, transformations, state, and grouping by key.
@@ -31,9 +29,7 @@ The focus is on concepts and architectural trade-offs. Connected examples follow
 - [Using the results](https://stream-processing-systems.github.io/serving/reading-a-live-result/): reading live results and acting on them.
 - [Operating a stream processing system](https://stream-processing-systems.github.io/operations/when-the-stream-outruns-the-processor/): overload, skew, observability, and recovery.
 
-### Planned
-
-- The whole system: tracing the data path and revisiting architectural decisions.
+- [The complete streaming system](https://stream-processing-systems.github.io/whole-system/following-one-system-from-event-to-result/) — how a usage record moves through pricing, the dashboard, recovery, and a warning.
 
 ## Errors and questions
 
